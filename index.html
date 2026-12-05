@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مكتب علي الطيب عبدالباقي للمحاماة والاستشارات القانونية</title>
+  <meta name="description" content="مكتب علي الطيب عبدالباقي للمحاماة والاستشارات القانونية والتوثيق والتحكيم - الخرطوم، السودان" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-dark: #061D33;
+      --navy-royal: #0C3B5E;
+      --navy-mid: #124B75;
+      --gold-light: #FFD466;
+      --gold-main: #F8A832;
+      --gold-deep: #C6831A;
+      --bg-light: #F7F9FC;
+      --surface: #FFFFFF;
+      --text-main: #132232;
+      --text-muted: #526477;
+      --border-soft: rgba(12, 59, 94, 0.12);
+      --border-gold: rgba(248, 168, 50, 0.45);
+      --shadow-sm: 0 6px 20px rgba(6, 29, 51, 0.06);
+      --shadow-lg: 0 20px 50px rgba(6, 29, 51, 0.16);
+      --radius-md: 14px;
+      --radius-lg: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1220px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--navy-dark);
+      color: #E2E8F0;
+      font-size: 0.86rem;
+      border-bottom: 1px solid rgba(248, 168, 50, 0.22);
+      padding: 8px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-links a:hover {
+      color: var(--gold-main);
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(12, 59, 94, 0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--gold-main);
+      box-shadow: 0 8px 25px rgba(6, 29, 51, 0.25);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #fff;
+    }
+
+    .brand-logo-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--gold-main);
+      background: var(--navy-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(248, 168, 50, 0.25);
+    }
+
+    .brand-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .brand-text h1 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.3;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #F1F5F9;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--gold-main);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-main), var(--gold-deep));
+      color: var(--navy-dark);
+      box-shadow: 0 6px 18px rgba(248, 168, 50, 0.35);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(248, 168, 50, 0.45);
+    }
+
+    .btn-outline-gold {
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      border: 1.5px solid var(--gold-main);
+    }
+
+    .btn-outline-gold:hover {
+      background: var(--gold-main);
+      color: var(--navy-dark);
+    }
+
+    .btn-navy {
+      background: var(--navy-royal);
+      color: #fff;
+    }
+
+    .btn-navy:hover {
+      background: var(--navy-dark);
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 20% 20%, #154C77 0%, var(--navy-royal) 48%, var(--navy-dark) 100%);
+      color: #fff;
+      padding: 72px 0 84px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(248, 168, 50, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .badge-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(248, 168, 50, 0.14);
+      border: 1px solid rgba(248, 168, 50, 0.45);
+      color: var(--gold-light);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+      font-weight: 900;
+      line-height: 1.32;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 span {
+      color: var(--gold-main);
+    }
+
+    .hero p {
+      color: #DCE6F1;
+      font-size: 1.06rem;
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .hero-quick-socials {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #F8FAFC;
+      font-size: 0.83rem;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .social-pill:hover {
+      background: var(--gold-main);
+      color: var(--navy-dark);
+      border-color: var(--gold-main);
+    }
+
+    .hero-card {
+      background: rgba(6, 29, 51, 0.72);
+      border: 1.5px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-logo-showcase {
+      width: 190px;
+      height: 190px;
+      margin: 0 auto 18px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 2px solid var(--gold-main);
+      background: var(--navy-dark);
+      box-shadow: 0 12px 32px rgba(248, 168, 50, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-logo-showcase img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-card h3 {
+      color: var(--gold-light);
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .hero-card p {
+      font-size: 0.9rem;
+      color: #CBD5E1;
+      margin-bottom: 16px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      border-top: 1px solid rgba(248, 168, 50, 0.25);
+      padding-top: 16px;
+    }
+
+    .stat-box strong {
+      display: block;
+      color: var(--gold-main);
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+
+    .stat-box span {
+      font-size: 0.78rem;
+      color: #CBD5E1;
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 46px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--gold-deep);
+      background: rgba(248, 168, 50, 0.14);
+      border: 1px solid rgba(248, 168, 50, 0.35);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+      color: var(--navy-royal);
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* 4 Identity Cards */
+    .identity-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .id-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      border: 1px solid var(--border-soft);
+      border-top: 4px solid var(--gold-main);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .id-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .id-card-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .id-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--navy-royal), var(--navy-dark));
+      color: var(--gold-light);
+      border: 1.5px solid var(--gold-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .id-card h3 {
+      font-size: 1.28rem;
+      color: var(--navy-royal);
+      font-weight: 800;
+    }
+
+    .id-card p, .id-card li {
+      color: #334155;
+      font-size: 0.96rem;
+    }
+
+    .id-card ul {
+      padding-right: 18px;
+      display: grid;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    /* Services */
+    .services-section {
+      background: #EEF3F8;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--gold-main);
+      transform: translateY(-4px);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(12, 59, 94, 0.08);
+      color: var(--navy-royal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+      border: 1px solid rgba(248, 168, 50, 0.35);
+    }
+
+    .service-card h3 {
+      font-size: 1.12rem;
+      color: var(--navy-royal);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    /* Platforms & Socials Section */
+    .platforms-section {
+      background: linear-gradient(180deg, var(--navy-royal) 0%, var(--navy-dark) 100%);
+      color: #fff;
+    }
+
+    .platforms-section .section-header h2 {
+      color: #fff;
+    }
+
+    .platforms-section .section-header p {
+      color: #CBD5E1;
+    }
+
+    .platforms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .platform-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(248, 168, 50, 0.32);
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: all 0.25s ease;
+    }
+
+    .platform-card:hover {
+      background: rgba(248, 168, 50, 0.16);
+      border-color: var(--gold-main);
+      transform: translateY(-3px);
+    }
+
+    .platform-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold-main));
+      color: var(--navy-dark);
+      font-weight: 900;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .platform-info strong {
+      display: block;
+      color: #fff;
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+
+    .platform-info span {
+      display: block;
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      direction: ltr;
+      text-align: right;
+      word-break: break-all;
+    }
+
+    /* Blog / Insights */
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .article-card {
+      background: var(--surface);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .article-meta {
+      font-size: 0.8rem;
+      color: var(--gold-deep);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .article-card h3 {
+      font-size: 1.1rem;
+      color: var(--navy-royal);
+      margin-bottom: 10px;
+    }
+
+    .article-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    /* Consultation Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .contact-info-box {
+      background: var(--navy-royal);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 1.5px solid var(--gold-main);
+    }
+
+    .contact-info-box h3 {
+      color: var(--gold-light);
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .contact-list li {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 0.94rem;
+    }
+
+    .contact-form {
+      background: var(--surface);
+      padding: 32px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy-royal);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1.5px solid #CBD5E1;
+      font-family: inherit;
+      font-size: 0.94rem;
+      background: #F8FAFC;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--navy-royal);
+      background: #fff;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: #CBD5E1;
+      padding: 46px 0 24px;
+      border-top: 3px solid var(--gold-main);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 30px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer h4 {
+      color: var(--gold-light);
+      margin-bottom: 12px;
+      font-size: 1.05rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-main);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      font-size: 0.86rem;
+      color: #94A3B8;
+    }
+
+    /* Admin Customizer Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 29, 51, 0.65);
+      z-index: 999;
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .drawer {
+      width: min(520px, 96vw);
+      background: #fff;
+      height: 100%;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: -10px 0 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--gold-main);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+
+    .drawer-head h3 {
+      color: var(--navy-royal);
+      font-size: 1.18rem;
+    }
+
+    .drawer-section {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .drawer-section h4 {
+      color: var(--navy-royal);
+      margin-bottom: 10px;
+      font-size: 0.98rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .identity-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>📍 السودان - الخرطوم | المحامي وموثق العقود والمُحكّم علي الطيب عبدالباقي الطيب</div>
+      <div class="topbar-links">
+        <a href="https://wa.me/249123018499" target="_blank">واتساب: 00249123018499</a>
+        <a href="tel:00249912472038">هاتف: 00249912472038</a>
+        <a href="mailto:aliadvoc5@gmail.com">aliadvoc5@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-logo-wrap" id="headerLogoContainer"></div>
+        <div class="brand-text">
+          <h1 id="siteNameHeader">مكتب علي الطيب عبدالباقي للمحاماة والاستشارات القانونية</h1>
+          <span id="siteSubtitleHeader">محاماة • استشارات قانونية • توثيق عقود • تحكيم</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#identity">من نحن ومنهجيتنا</a></li>
+          <li><a href="#services">الخدمات القانونية</a></li>
+          <li><a href="#platforms">منصات المكتب</a></li>
+          <li><a href="#articles">المدونة</a></li>
+          <li><a href="#contact">طلب استشارة</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline-gold" onclick="openDrawer()">⚙️ تخصيص وتطوير</button>
+        <a href="#contact" class="btn btn-gold">احجز استشارة</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-gold">⚖️ الخرطوم – السودان • www.alialtayeblaw.com</div>
+        <h2 id="heroTitle">حماية قانونية راسخة ورؤية <span>استشارية تواكب أعمالك</span></h2>
+        <p id="heroDesc">
+          مكتب علي الطيب عبدالباقي للمحاماة والاستشارات القانونية والتوثيق والتحكيم؛ نقدم حلولاً قانونية متكاملة للأفراد والشركات والمستثمرين بأعلى معايير الدقة والأمانة المهنية.
+        </p>
+
+        <div class="hero-cta">
+          <a href="https://wa.me/249123018499" target="_blank" class="btn btn-gold">💬 تواصل فوري عبر واتساب</a>
+          <a href="#contact" class="btn btn-outline-gold">📋 طلب استشارة قانونية</a>
+        </div>
+
+        <div class="hero-quick-socials" id="heroQuickSocials"></div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-logo-showcase" id="heroLogoContainer"></div>
+        <h3>الأستاذ / علي الطيب عبدالباقي الطيب</h3>
+        <p>محامٍ وموثق عقود ومُحكّم معتمد — الخرطوم، السودان</p>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong>محاماة وتقاضٍ</strong>
+            <span>تمثيل أمام المحاكم</span>
+          </div>
+          <div class="stat-box">
+            <strong>توثيق وعقود</strong>
+            <span>صياغة واعتماد رسمي</span>
+          </div>
+          <div class="stat-box">
+            <strong>شركات واستثمار</strong>
+            <span>تأسيس وحماية حقوق</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Identity Cards Section -->
+  <section id="identity">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">هوية المكتب ورؤيته</span>
+        <h2>ركائز العمل في مكتب علي الطيب عبدالباقي</h2>
+        <p>منهجية مؤسسية واضحة تجمع بين الخبرة القضائية العميقة والمواكبة الحديثة لخدمة موكلينا.</p>
+      </div>
+
+      <div class="identity-grid" id="identityCardsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">مجالات الممارسة</span>
+        <h2>الخدمات القانونية والتخصصات</h2>
+        <p>خدمات قانونية شاملة مصممة لحماية مصالح الأفراد والشركات ورواد الأعمال.</p>
+      </div>
+
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Platforms & Social Media Section -->
+  <section class="platforms-section" id="platforms">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" style="color: var(--gold-light);">قنوات التواصل الرسمية</span>
+        <h2>منصات المكتب وحسابات التواصل</h2>
+        <p>تواصل معنا مباشرة أو تابع إصداراتنا ومقالاتنا القانونية عبر جميع المنصات الرسمية المعتمدة.</p>
+      </div>
+
+      <div class="platforms-grid" id="platformsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Articles / Blog Section -->
+  <section id="articles">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">المعرفة القانونية</span>
+        <h2>المدونة والمقالات القانونية</h2>
+        <p>تحليلات وإرشادات قانونية مبسطة حول الشركات، العقود، التحول الرقمي، وحماية الحقوق.</p>
+      </div>
+
+      <div class="articles-grid" id="articlesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Consultation & Contact Section -->
+  <section class="services-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">تواصل معنا</span>
+        <h2>طلب استشارة قانونية</h2>
+        <p>أرسل استفسارك مباشرة ليتم تحويله إلى واتساب المكتب أو البريد الإلكتروني الرسمي فوراً.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-box">
+          <h3>بيانات التواصل المباشر</h3>
+          <p>يسعدنا استقبال استفساراتكم وطلبات التأسيس والتوثيق والاستشارات القانونية عبر القنوات التالية:</p>
+          <ul class="contact-list">
+            <li>📍 <strong>المقر:</strong> السودان - الخرطوم</li>
+            <li>🌐 <strong>الموقع الرسمي:</strong> www.alialtayeblaw.com</li>
+            <li>💬 <strong>واتساب مباشر:</strong> 00249123018499</li>
+            <li>📞 <strong>هاتف المكتب:</strong> 00249912472038</li>
+            <li>✉️ <strong>البريد الإلكتروني:</strong> aliadvoc5@gmail.com</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" onsubmit="handleConsultationSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>الاسم الكامل</label>
+              <input type="text" id="clientName" required placeholder="أدخل اسمك الكريم" />
+            </div>
+            <div class="form-group">
+              <label>رقم الهاتف / واتساب</label>
+              <input type="tel" id="clientPhone" required placeholder="مثال: 00249..." />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>نوع الخدمة المطلوبة</label>
+            <select id="serviceType">
+              <option value="استشارة قانونية عامة">استشارة قانونية عامة</option>
+              <option value="تأسيس شركات وعقود تجارية">تأسيس شركات وعقود تجارية</option>
+              <option value="أعمال التوثيق والعقود">أعمال التوثيق والعقود</option>
+              <option value="قضايا وتقاضٍ وتحكيم">قضايا وتقاضٍ وتحكيم</option>
+              <option value="ملكية فكرية وعلامات تجارية">ملكية فكرية وعلامات تجارية</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>ملخص الموضوع</label>
+            <textarea id="clientMsg" rows="4" required placeholder="اكتب نبذة مختصرة عن موضوع الاستشارة..."></textarea>
+          </div>
+
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button type="submit" class="btn btn-gold">إرسال عبر واتساب المكتب</button>
+            <button type="button" class="btn btn-navy" onclick="sendViaEmail()">إرسال عبر البريد الإلكتروني</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>مكتب علي الطيب عبدالباقي للمحاماة والاستشارات القانونية</h4>
+          <p style="font-size:0.9rem; line-height:1.8;">
+            محاماة • استشارات قانونية • توثيق عقود • تحكيم.<br />
+            المقر: الخرطوم – السودان | الموقع الرسمي: www.alialtayeblaw.com
+          </p>
+        </div>
+
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#identity">من نحن ومنهجيتنا</a></li>
+            <li><a href="#services">الخدمات القانونية</a></li>
+            <li><a href="#platforms">منصات التواصل</a></li>
+            <li><a href="#contact">طلب استشارة</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>تواصل مباشر</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/249123018499" target="_blank">واتساب: 00249123018499</a></li>
+            <li><a href="tel:00249912472038">هاتف: 00249912472038</a></li>
+            <li><a href="mailto:aliadvoc5@gmail.com">aliadvoc5@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="yearNow"></span> جميع الحقوق محفوظة — مكتب علي الطيب عبدالباقي للمحاماة والاستشارات القانونية
+      </div>
+    </div>
+  </footer>
+
+  <!-- Customizer & Extensibility Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="if(event.target===this) closeDrawer()">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h3>⚙️ لوحة تخصيص وتطوير الموقع</h3>
+        <button class="btn btn-navy" style="padding:6px 12px;" onclick="closeDrawer()">إغلاق</button>
+      </div>
+
+      <div class="drawer-section">
+        <h4>1. الشعار الرسمي للمكتب (Logo)</h4>
+        <p style="font-size:0.84rem; color:#475569; margin-bottom:8px;">
+          الشعار الرسمي ثلاثي الأبعاد مدمج حالياً، ويمكنك تحديثه بأي صورة شعار جديدة:
+        </p>
+        <input type="file" accept="image/*" onchange="handleLogoUpload(event)" />
+      </div>
+
+      <div class="drawer-section">
+        <h4>2. تعديل نصوص الواجهة الرئيسية</h4>
+        <div class="form-group">
+          <label>عنوان الواجهة</label>
+          <input type="text" id="editHeroTitle" />
+        </div>
+        <div class="form-group">
+          <label>الوصف التعريفي</label>
+          <textarea id="editHeroDesc" rows="3"></textarea>
+        </div>
+        <button class="btn btn-gold" onclick="saveHeroEdits()">حفظ تعديلات الواجهة</button>
+      </div>
+
+      <div class="drawer-section">
+        <h4>3. إضافة خدمة قانونية جديدة</h4>
+        <div class="form-group">
+          <label>عنوان الخدمة</label>
+          <input type="text" id="newServiceTitle" placeholder="مثال: صياغة عقود الاستثمار" />
+        </div>
+        <div class="form-group">
+          <label>وصف الخدمة</label>
+          <textarea id="newServiceDesc" rows="2" placeholder="وصف مختصر للخدمة..."></textarea>
+        </div>
+        <button class="btn btn-navy" onclick="addNewService()">+ إضافة الخدمة</button>
+      </div>
+
+      <div class="drawer-section">
+        <h4>4. إضافة مقال قانوني جديد</h4>
+        <div class="form-group">
+          <label>عنوان المقال</label>
+          <input type="text" id="newArticleTitle" placeholder="عنوان المقال القانوني" />
+        </div>
+        <div class="form-group">
+          <label>ملخص المقال</label>
+          <textarea id="newArticleSummary" rows="2" placeholder="ملخص يظهر في البطاقة..."></textarea>
+        </div>
+        <button class="btn btn-navy" onclick="addNewArticle()">+ نشر المقال</button>
+      </div>
+
+      <div class="drawer-section">
+        <h4>5. تصدير بيانات الموقع أو استعادة الافتراضي</h4>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-gold" onclick="exportSiteJSON()">تصدير إعدادات الموقع (JSON)</button>
+          <button class="btn btn-navy" onclick="resetSiteData()">استعادة الإعدادات الافتراضية</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const EMBEDDED_OFFICIAL_LOGO = "";
+
+    const FALLBACK_SVG_LOGO = `
+      <svg viewBox="0 0 200 200" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFD466"/>
+            <stop offset="50%" stop-color="#F8A832"/>
+            <stop offset="100%" stop-color="#C6831A"/>
+          </linearGradient>
+        </defs>
+        <rect width="200" height="200" fill="#061D33"/>
+        <path d="M100 18 L172 52 L172 112 C172 152 140 176 100 186 C60 176 28 152 28 112 L28 52 Z" fill="none" stroke="url(#goldGrad)" stroke-width="6"/>
+        <line x1="45" y1="68" x2="155" y2="68" stroke="url(#goldGrad)" stroke-width="6" stroke-linecap="round"/>
+        <path d="M48 68 L34 104 L62 104 Z M32 104 Q48 120 64 104 Z" fill="url(#goldGrad)"/>
+        <path d="M152 68 L138 104 L166 104 Z M136 104 Q152 120 168 104 Z" fill="url(#goldGrad)"/>
+        <text x="100" y="146" text-anchor="middle" fill="url(#goldGrad)" font-family="Cairo, sans-serif" font-weight="900" font-size="56">AT</text>
+      </svg>
+    `;
+
+    const DEFAULT_SITE_DATA = {
+      logoUrl: EMBEDDED_OFFICIAL_LOGO || "",
+      heroTitle: "حماية قانونية راسخة ورؤية استشارية تواكب أعمالك",
+      heroDesc: "مكتب علي الطيب عبدالباقي للمحاماة والاستشارات القانونية والتوثيق والتحكيم؛ نقدم حلولاً قانونية متكاملة للأفراد والشركات والمستثمرين بأعلى معايير الدقة والأمانة المهنية.",
+      identityCards: [
+        {
+          num: "1",
+          title: "من نحن",
+          type: "text",
+          content: "مكتب محاماة واستشارات قانونية وتوثيق وتحكيم مقره الخرطوم – السودان، بإدارة المحامي وموثق العقود والمُحكّم علي الطيب عبدالباقي الطيب. نقدم خدمات متكاملة للأفراد والشركات والمستثمرين في تأسيس الشركات، العقود، الملكية الفكرية، التقاضي، والاستشارات القانونية بأعلى معايير الأمانة والمهنية."
+        },
+        {
+          num: "2",
+          title: "لماذا تختارنا",
+          type: "list",
+          items: [
+            "الخبرة والرصانة: تراكم عملي في الترافع القضائي، صياغة العقود، وحماية الحقوق النظامية والمالية.",
+            "الشفافية وخدمة الموكل: وضوح آليات العمل، المتابعة المستمرة للملفات، والتركيز على الحلول الوقائية والودية لتوفير الوقت والجهد.",
+            "المواكبة والحداثة: توظيف الأدوات الرقمية وقنوات التواصل السريعة لتسهيل وصول الموكلين وتقديم استشارات دقيقة في الوقت المناسب."
+          ]
+        },
+        {
+          num: "3",
+          title: "استراتيجيتنا",
+          type: "list",
+          items: [
+            "التخصص القطعي: تقديم حلول قانونية مصممة لقطاعات محددة كالشركات، الاستثمار، والعقارات والملكية الفكرية.",
+            "القيادة الفكرية: تبسيط القوانين والمستجدات التشريعية ونشر التحليلات القانونية لتعزيز الوعي وحماية الأعمال.",
+            "الشراكة المستدامة: مرافقة العملاء كمساند قانوني موثوق ينمو مع مشاريعهم ويحمي مصالحهم على المدى الطويل."
+          ]
+        },
+        {
+          num: "4",
+          title: "منهجيتنا",
+          type: "list",
+          items: [
+            "1. دراسة الملف والمرجعية النظامية: فحص المستندات والوقائع وتحديد الإطار القانوني والنظامي الحاكم بدقة.",
+            "2. تقييم البدائل والمخاطر: موازنة الخيارات القانونية المتاحة وتوضيح المزايا والقيود والآثار العملية قبل اتخاذ القرار.",
+            "3. التنفيذ والمتابعة الوقائية: صياغة الإجراءات أو العقود أو المذكرات بوضوح مع متابعة التنفيذ والحد من النزاعات المستقبلية."
+          ]
+        }
+      ],
+      services: [
+        {
+          icon: "🏢",
+          title: "تأسيس الشركات وحوكمتها",
+          desc: "تأسيس الشركات التجارية، إعداد عقود التأسيس واللوائح الداخلية، وتنظيم علاقات الشركاء وفق القوانين السارية."
+        },
+        {
+          icon: "✍️",
+          title: "أعمال التوثيق وصياغة العقود",
+          desc: "صياغة ومراجعة وتوثيق العقود التجارية والمدنية والوكالات والاتفاقيات بما يضمن حماية الحقوق وتفادي النزاعات."
+        },
+        {
+          icon: "⚖️",
+          title: "القضايا والتقاضي والتحكيم",
+          desc: "التمثيل القانوني أمام المحاكم بمختلف درجاتها، وإدارة ملفات التحكيم والتسويات الودية بكفاءة عالية."
+        },
+        {
+          icon: "🛡️",
+          title: "الملكية الفكرية والعلامات التجارية",
+          desc: "تسجيل وحماية العلامات التجارية وبراءات الاختراع والتطبيقات الرقمية وحقوق المؤلف."
+        },
+        {
+          icon: "💼",
+          title: "الاستشارات القانونية والامتثال",
+          desc: "تقديم الرأي القانوني الموثق للمؤسسات والمستثمرين ومراجعة الامتثال التنظيمي والمالي."
+        },
+        {
+          icon: "🌐",
+          title: "الخدمات الرقمية ومنصة بلدنا",
+          desc: "مواكبة الإجراءات الإلكترونية والمعاملات الرقمية وتقديم الدعم القانوني للمنصات والتطبيقات."
+        }
+      ],
+      platforms: [
+        { name: "الموقع الإلكتروني الرسمي", handle: "www.alialtayeblaw.com", url: "https://www.alialtayeblaw.com", badge: "🌐" },
+        { name: "واتساب مباشر", handle: "00249123018499", url: "https://wa.me/249123018499", badge: "💬" },
+        { name: "هاتف المكتب", handle: "00249912472038", url: "tel:00249912472038", badge: "📞" },
+        { name: "البريد الإلكتروني", handle: "aliadvoc5@gmail.com", url: "mailto:aliadvoc5@gmail.com", badge: "✉️" },
+        { name: "فيسبوك (Facebook)", handle: "Ali AlTayeb Law", url: "https://www.facebook.com/1HYo9JVYFm", badge: "f" },
+        { name: "إنستغرام (Instagram)", handle: "@ali_eltayeb", url: "https://www.instagram.com/ali_eltayeb", badge: "IG" },
+        { name: "ثريدز (Threads)", handle: "@ali_eltayeb", url: "https://www.threads.net/@ali_eltayeb", badge: "@" },
+        { name: "إكس / تويتر (X)", handle: "@AliEltayebAbdal", url: "https://x.com/AliEltayebAbdal", badge: "X" },
+        { name: "يوتيوب (YouTube)", handle: "@alialtayeblaw", url: "https://www.youtube.com/@alialtayeblaw", badge: "▶" },
+        { name: "تيك توك (TikTok)", handle: "@alialtaye.blaw", url: "https://www.tiktok.com/@alialtaye.blaw", badge: "♪" }
+      ],
+      articles: [
+        {
+          date: "إرشادات الشركات",
+          title: "أهمية الصياغة الوقائية في عقود الشراكة والوكالات التجارية",
+          summary: "كيف تحمي البنود المحكمة أطراف العقد من النزاعات المستقبلية وتحدد آليات فض الخلاف بوضوح."
+        },
+        {
+          date: "الملكية الفكرية",
+          title: "حماية العلامات التجارية والتطبيقات الرقمية في بيئة الأعمال الحديثة",
+          summary: "خطوات عملية لتسجيل العلامة التجارية وحماية حقوق الملكية الفكرية للمشاريع الناشئة والشركات."
+        },
+        {
+          date: "الخدمات العدلية الرقمية",
+          title: "التحول الرقمي في المعاملات القانونية والتوثيق",
+          summary: "نظرة على دور المنصات الرقمية في تسهيل إجراءات التوثيق والمتابعة القانونية للموكلين داخل السودان وخارجه."
+        }
+      ]
+    };
+
+    const STORAGE_KEY = "alialtayeb_law_website_v1";
+
+    function loadSiteData() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          return { ...DEFAULT_SITE_DATA, ...parsed };
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_SITE_DATA));
+    }
+
+    let siteData = loadSiteData();
+
+    function saveSiteData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(siteData));
+      } catch (e) {
+        alert("تعذر الحفظ في المتصفح بسبب حجم الصورة؛ يمكنك تصدير نسخة JSON.");
+      }
+      renderAll();
+    }
+
+    function renderLogos() {
+      const headerEl = document.getElementById("headerLogoContainer");
+      const heroEl = document.getElementById("heroLogoContainer");
+      const logoSrc = siteData.logoUrl || EMBEDDED_OFFICIAL_LOGO;
+      if (logoSrc) {
+        headerEl.innerHTML = `<img src="${logoSrc}" alt="شعار مكتب علي الطيب عبدالباقي" />`;
+        heroEl.innerHTML = `<img src="${logoSrc}" alt="الشعار الرسمي للمكتب" />`;
+      } else {
+        headerEl.innerHTML = FALLBACK_SVG_LOGO;
+        heroEl.innerHTML = FALLBACK_SVG_LOGO;
+      }
+    }
+
+    function renderAll() {
+      renderLogos();
+      document.getElementById("heroTitle").innerHTML = siteData.heroTitle;
+      document.getElementById("heroDesc").textContent = siteData.heroDesc;
+
+      const quickSocials = document.getElementById("heroQuickSocials");
+      quickSocials.innerHTML = siteData.platforms.slice(4).map(p => `
+        <a class="social-pill" href="${p.url}" target="_blank" rel="noopener">${p.badge} ${p.name.split(" ")[0]}</a>
+      `).join("");
+
+      const idGrid = document.getElementById("identityCardsGrid");
+      idGrid.innerHTML = siteData.identityCards.map(card => `
+        <article class="id-card">
+          <div class="id-card-head">
+            <div class="id-num">${card.num}</div>
+            <h3>${card.title}</h3>
+          </div>
+          ${card.type === "list"
+            ? `<ul>${card.items.map(item => `<li>${item}</li>`).join("")}</ul>`
+            : `<p>${card.content}</p>`
+          }
+        </article>
+      `).join("");
+
+      const srvGrid = document.getElementById("servicesGrid");
+      srvGrid.innerHTML = siteData.services.map(s => `
+        <div class="service-card">
+          <div class="service-icon">${s.icon}</div>
+          <h3>${s.title}</h3>
+          <p>${s.desc}</p>
+        </div>
+      `).join("");
+
+      const platGrid = document.getElementById("platformsGrid");
+      platGrid.innerHTML = siteData.platforms.map(p => `
+        <a class="platform-card" href="${p.url}" target="_blank" rel="noopener">
+          <div class="platform-badge">${p.badge}</div>
+          <div class="platform-info">
+            <strong>${p.name}</strong>
+            <span>${p.handle}</span>
+          </div>
+        </a>
+      `).join("");
+
+      const artGrid = document.getElementById("articlesGrid");
+      artGrid.innerHTML = siteData.articles.map(a => `
+        <article class="article-card">
+          <div>
+            <div class="article-meta">📌 ${a.date}</div>
+            <h3>${a.title}</h3>
+            <p>${a.summary}</p>
+          </div>
+          <a href="#contact" style="color:var(--navy-royal); font-weight:700; font-size:0.9rem;">اطلب استشارة حول الموضوع ←</a>
+        </article>
+      `).join("");
+
+      document.getElementById("editHeroTitle").value = siteData.heroTitle;
+      document.getElementById("editHeroDesc").value = siteData.heroDesc;
+    }
+
+    function openDrawer() {
+      document.getElementById("drawerBackdrop").classList.add("open");
+    }
+
+    function closeDrawer() {
+      document.getElementById("drawerBackdrop").classList.remove("open");
+    }
+
+    function handleLogoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        siteData.logoUrl = evt.target.result;
+        saveSiteData();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveHeroEdits() {
+      siteData.heroTitle = document.getElementById("editHeroTitle").value.trim() || siteData.heroTitle;
+      siteData.heroDesc = document.getElementById("editHeroDesc").value.trim() || siteData.heroDesc;
+      saveSiteData();
+      alert("تم حفظ تعديلات الواجهة الرئيسية.");
+    }
+
+    function addNewService() {
+      const title = document.getElementById("newServiceTitle").value.trim();
+      const desc = document.getElementById("newServiceDesc").value.trim();
+      if (!title || !desc) return alert("يرجى إدخال عنوان ووصف الخدمة.");
+      siteData.services.push({ icon: "⚖️", title, desc });
+      document.getElementById("newServiceTitle").value = "";
+      document.getElementById("newServiceDesc").value = "";
+      saveSiteData();
+      alert("تمت إضافة الخدمة بنجاح.");
+    }
+
+    function addNewArticle() {
+      const title = document.getElementById("newArticleTitle").value.trim();
+      const summary = document.getElementById("newArticleSummary").value.trim();
+      if (!title || !summary) return alert("يرجى إدخال عنوان وملخص المقال.");
+      siteData.articles.unshift({ date: "مقال جديد", title, summary });
+      document.getElementById("newArticleTitle").value = "";
+      document.getElementById("newArticleSummary").value = "";
+      saveSiteData();
+      alert("تم نشر المقال في المدونة.");
+    }
+
+    function exportSiteJSON() {
+      const blob = new Blob([JSON.stringify(siteData, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "alialtayeblaw_website_config.json";
+      a.click();
+    }
+
+    function resetSiteData() {
+      if (!confirm("هل تريد استعادة النصوص والإعدادات الافتراضية للموقع؟")) return;
+      localStorage.removeItem(STORAGE_KEY);
+      siteData = JSON.parse(JSON.stringify(DEFAULT_SITE_DATA));
+      renderAll();
+    }
+
+    function handleConsultationSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const phone = document.getElementById("clientPhone").value.trim();
+      const type = document.getElementById("serviceType").value;
+      const msg = document.getElementById("clientMsg").value.trim();
+      const text = `السلام عليكم ورحمة الله،%0Aطلب استشارة من موقع مكتب علي الطيب عبدالباقي للمحاماة:%0A- الاسم: ${encodeURIComponent(name)}%0A- الهاتف: ${encodeURIComponent(phone)}%0A- الخدمة: ${encodeURIComponent(type)}%0A- التفاصيل: ${encodeURIComponent(msg)}`;
+      window.open(`https://wa.me/249123018499?text=${text}`, "_blank");
+    }
+
+    function sendViaEmail() {
+      const name = document.getElementById("clientName").value.trim();
+      const phone = document.getElementById("clientPhone").value.trim();
+      const type = document.getElementById("serviceType").value;
+      const msg = document.getElementById("clientMsg").value.trim();
+      const subject = encodeURIComponent(`طلب استشارة قانونية - ${type}`);
+      const body = encodeURIComponent(`الاسم: ${name}
+الهاتف: ${phone}
+نوع الخدمة: ${type}
+
+تفاصيل الموضوع:
+${msg}`);
+      window.location.href = `mailto:aliadvoc5@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+    renderAll();
+  </script>
+</body>
+</html>
