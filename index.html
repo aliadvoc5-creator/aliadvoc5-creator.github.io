@@ -852,7 +852,6 @@
       </nav>
 
       <div class="nav-actions">
-        <button class="btn btn-outline-gold" onclick="openDrawer()">⚙️ تخصيص وتطوير</button>
         <a href="#contact" class="btn btn-gold">احجز استشارة</a>
       </div>
     </div>
@@ -1324,69 +1323,6 @@
 
       document.getElementById("editHeroTitle").value = siteData.heroTitle;
       document.getElementById("editHeroDesc").value = siteData.heroDesc;
-    }
-
-    function openDrawer() {
-      document.getElementById("drawerBackdrop").classList.add("open");
-    }
-
-    function closeDrawer() {
-      document.getElementById("drawerBackdrop").classList.remove("open");
-    }
-
-    function handleLogoUpload(e) {
-      const file = e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = function(evt) {
-        siteData.logoUrl = evt.target.result;
-        saveSiteData();
-      };
-      reader.readAsDataURL(file);
-    }
-
-    function saveHeroEdits() {
-      siteData.heroTitle = document.getElementById("editHeroTitle").value.trim() || siteData.heroTitle;
-      siteData.heroDesc = document.getElementById("editHeroDesc").value.trim() || siteData.heroDesc;
-      saveSiteData();
-      alert("تم حفظ تعديلات الواجهة الرئيسية.");
-    }
-
-    function addNewService() {
-      const title = document.getElementById("newServiceTitle").value.trim();
-      const desc = document.getElementById("newServiceDesc").value.trim();
-      if (!title || !desc) return alert("يرجى إدخال عنوان ووصف الخدمة.");
-      siteData.services.push({ icon: "⚖️", title, desc });
-      document.getElementById("newServiceTitle").value = "";
-      document.getElementById("newServiceDesc").value = "";
-      saveSiteData();
-      alert("تمت إضافة الخدمة بنجاح.");
-    }
-
-    function addNewArticle() {
-      const title = document.getElementById("newArticleTitle").value.trim();
-      const summary = document.getElementById("newArticleSummary").value.trim();
-      if (!title || !summary) return alert("يرجى إدخال عنوان وملخص المقال.");
-      siteData.articles.unshift({ date: "مقال جديد", title, summary });
-      document.getElementById("newArticleTitle").value = "";
-      document.getElementById("newArticleSummary").value = "";
-      saveSiteData();
-      alert("تم نشر المقال في المدونة.");
-    }
-
-    function exportSiteJSON() {
-      const blob = new Blob([JSON.stringify(siteData, null, 2)], { type: "application/json" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "alialtayeblaw_website_config.json";
-      a.click();
-    }
-
-    function resetSiteData() {
-      if (!confirm("هل تريد استعادة النصوص والإعدادات الافتراضية للموقع؟")) return;
-      localStorage.removeItem(STORAGE_KEY);
-      siteData = JSON.parse(JSON.stringify(DEFAULT_SITE_DATA));
-      renderAll();
     }
 
     function handleConsultationSubmit(e) {
